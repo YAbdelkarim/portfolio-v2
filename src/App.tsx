@@ -1,6 +1,4 @@
-import "./App.css";
-import "./components/navbar";
-import NavBar from "./components/navbar";
+import NavBar from "./components/navbar/navbar";
 
 function App() {
   return (

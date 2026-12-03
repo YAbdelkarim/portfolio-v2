@@ -50,7 +50,7 @@ h2 {
 }
 .coin {
   height: 1.4rem;
-  content: url("../assets/coin_0001.png");
+  content: url("../../assets/images/coin_0001.png");
   animation: coin 0.8s infinite linear;
   image-rendering: pixelated;
 }
@@ -87,22 +87,22 @@ h2 {
 }
 @keyframes coin {
   0% {
-    content: url("../assets/coin_0002.png");
+    content: url("../../assets/images/coin_0002.png");
   }
   24.99% {
-    content: url("../assets/coin_0002.png");
+    content: url("../../assets/images/coin_0002.png");
   }
   25% {
-    content: url("../assets/coin_0003.png");
+    content: url("../../assets/images/coin_0003.png");
   }
   49.99% {
-    content: url("../assets/coin_0003.png");
+    content: url("../../assets/images/coin_0003.png");
   }
   50% {
-    content: url("../assets/coin_0001.png");
+    content: url("../../assets/images/coin_0001.png");
   }
   100% {
-    content: url("../assets/coin_0001.png");
+    content: url("../../assets/images/coin_0001.png");
   }
 }
 @keyframes textflicker {
