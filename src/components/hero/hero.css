@@ -1,0 +1,410 @@
+#hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  font-size: 0.8rem;
+  background-color: var(--sky-color);
+  letter-spacing: 0.1rem;
+}
+#hero img {
+  image-rendering: pixelated;
+}
+.cloud {
+  z-index: -1;
+  height: 100%;
+  width: auto;
+  flex-shrink: 0;
+}
+.cloud-1 {
+  position: absolute;
+  top: 10%;
+}
+.cloud-1 .cloud {
+  position: relative;
+  left: 20%;
+}
+.cloud-2 {
+  position: absolute;
+  top: 20%;
+}
+.cloud-2 .cloud {
+  position: relative;
+  left: 60%;
+}
+.cloud-3 {
+  position: absolute;
+  top: 30%;
+}
+.clouds-carousel {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  height: 8%;
+  > * {
+    flex: 0 0 100%;
+  }
+}
+.cloud-group {
+  display: flex;
+  height: 100%;
+  will-change: transform;
+  gap: 100px;
+  padding-right: 100px;
+}
+.cloud-group-1 {
+  animation: slide 30s linear infinite;
+}
+.cloud-group-2 {
+  animation: slide 35s linear infinite;
+}
+.cloud-group-3 {
+  animation: slide 28s linear infinite;
+}
+main h1,
+main p {
+  z-index: 3;
+  animation: textflicker 0.05s infinite alternate;
+}
+.hover-text {
+  opacity: 0;
+  color: yellow;
+  transition: opacity 0.3s ease-in;
+}
+.youssef {
+  font-size: inherit;
+  letter-spacing: initial;
+}
+.title:hover {
+  > * {
+    opacity: 1;
+  }
+}
+.blocks {
+  position: absolute;
+  bottom: 15%;
+  left: 40%;
+  height: 5%;
+  display: flex;
+}
+.block {
+  height: 90%;
+}
+.questionBlock {
+  height: 90%;
+  content: url("./animations/question-block/questionMarkBlock_0001.png");
+  animation: questionBlock 0.8s infinite linear;
+}
+.pipe {
+  position: absolute;
+  bottom: 0;
+  left: 5%;
+  height: 10%;
+  z-index: 1;
+}
+.mountain {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: 6.5%;
+}
+.bush {
+  position: absolute;
+  bottom: 0;
+  left: 20%;
+  height: 5.5%;
+}
+.bush2 {
+  position: absolute;
+  bottom: 0;
+  left: 75%;
+  height: 5.5%;
+  display: none;
+}
+.character {
+  position: absolute;
+  display: flex;
+  align-items: end;
+  bottom: 0;
+  width: 100%;
+  height: 25%;
+  overflow: hidden;
+}
+.mario {
+  position: relative;
+  height: 20%;
+  will-change: transform;
+  animation: mario 4s linear;
+}
+.goomba {
+  position: relative;
+  height: 20%;
+  will-change: transform;
+  animation: goomba 4s linear;
+}
+.hundred {
+  position: relative;
+  height: 20%;
+}
+.hundred::after {
+  position: absolute;
+  bottom: 0;
+  left: calc(var(--stomp-x) + 22px);
+  color: #fff;
+  content: "";
+  font-family: "Minecraft", "SuperMario85", sans-serif;
+  font-size: 1.5rem !important;
+  text-shadow: none;
+  will-change: transform, opacity;
+  animation: hundred 4s linear forwards;
+}
+@keyframes hundred {
+  0%,
+  82.39% {
+    content: "";
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  82.4% {
+    content: "100";
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  99.99% {
+    opacity: 1;
+  }
+  100% {
+    content: "100";
+    opacity: 0;
+    transform: translateX(-50%) translateY(-350%);
+  }
+}
+@keyframes mario {
+  0% {
+    transform: translateX(var(--pipe-exit-x));
+    bottom: 0;
+    content: url("./animations/mario/Stand.png");
+  }
+  4% {
+    bottom: 0;
+  }
+  16% {
+    bottom: 40%;
+  }
+  23.99% {
+    content: url("./animations/mario/Stand.png");
+  }
+  24% {
+    transform: translateX(var(--pipe-exit-x));
+    bottom: 40%;
+    content: url("./animations/mario/Jump.png");
+  }
+  27% {
+    bottom: 46%;
+  }
+  29% {
+    bottom: 42%;
+  }
+  31% {
+    bottom: 30%;
+  }
+  32.99% {
+    content: url("./animations/mario/Jump.png");
+  }
+  33% {
+    transform: translateX(var(--land-x));
+    bottom: 0;
+    content: url("./animations/mario/Run_0001.png");
+  }
+  36.5% {
+    content: url("./animations/mario/Run_0002.png");
+  }
+  40% {
+    content: url("./animations/mario/Run_0003.png");
+  }
+  43.5% {
+    content: url("./animations/mario/Run_0002.png");
+  }
+  47% {
+    content: url("./animations/mario/Run_0001.png");
+  }
+  50.5% {
+    content: url("./animations/mario/Run_0002.png");
+  }
+  54% {
+    content: url("./animations/mario/Run_0003.png");
+  }
+  57.5% {
+    content: url("./animations/mario/Run_0002.png");
+  }
+  61% {
+    content: url("./animations/mario/Run_0001.png");
+  }
+  64.5% {
+    content: url("./animations/mario/Run_0002.png");
+  }
+  67.99% {
+    content: url("./animations/mario/Run_0002.png");
+  }
+  68% {
+    content: url("./animations/mario/Jump.png");
+    bottom: 0;
+  }
+  71.5% {
+    bottom: 35%;
+  }
+  74% {
+    bottom: 55%;
+  }
+  75.8% {
+    bottom: 60%;
+  }
+  77.7% {
+    bottom: 55%;
+  }
+  80.2% {
+    bottom: 35%;
+  }
+  82.4% {
+    bottom: 15%;
+  }
+  84.3% {
+    bottom: 22%;
+  }
+  85.5% {
+    bottom: 25%;
+  }
+  86.8% {
+    bottom: 22%;
+  }
+  88% {
+    bottom: 16%;
+  }
+  90.49% {
+    content: url("./animations/mario/Jump.png");
+  }
+  90.5% {
+    content: url("./animations/mario/Run_0003.png");
+    bottom: 0;
+  }
+  94% {
+    content: url("./animations/mario/Run_0002.png");
+  }
+  97.5% {
+    content: url("./animations/mario/Run_0001.png");
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+@keyframes goomba {
+  0% {
+    transform: translateX(120vw);
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  32.99% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  33% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  36% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  39% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  42% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  45% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  48% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  51% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  54% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  57% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  60% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  63% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  66% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  69% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  72% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  75% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  78% {
+    content: url("./animations/goomba/goomba_0001.png");
+  }
+  81% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  82.39% {
+    content: url("./animations/goomba/goomba_0002.png");
+  }
+  82.4% {
+    transform: translateX(var(--stomp-x));
+    content: url("./animations/goomba/squish.png");
+  }
+  100% {
+    transform: translateX(var(--stomp-x));
+    content: url("./animations/goomba/squish.png");
+  }
+}
+@keyframes questionBlock {
+  0% {
+    content: url("./animations/question-block/questionMarkBlock_0001.png");
+  }
+  24.99% {
+    content: url("./animations/question-block/questionMarkBlock_0001.png");
+  }
+  25% {
+    content: url("./animations/question-block/questionMarkBlock_0002.png");
+  }
+  49.99% {
+    content: url("./animations/question-block/questionMarkBlock_0002.png");
+  }
+  50% {
+    content: url("./animations/question-block/questionMarkBlock_0003.png");
+  }
+  100% {
+    content: url("./animations/question-block/questionMarkBlock_0003.png");
+  }
+}
+@media screen and (min-width: 340px) {
+  #hero {
+    font-size: 1rem;
+  }
+}
+@media screen and (min-width: 500px) {
+  #hero {
+    font-size: 1.5rem;
+  }
+}
+@media screen and (min-width: 768px) {
+  #hero {
+    font-size: 1.8rem;
+  }
+  .bush2 {
+    display: initial;
+  }
+}

@@ -1,9 +1,15 @@
+import Hero from "./components/hero/hero";
 import NavBar from "./components/navbar/navbar";
 
 function App() {
   return (
     <>
-      <NavBar />
+      <header>
+        <NavBar />
+      </header>
+      <main>
+        <Hero />
+      </main>
     </>
   );
 }

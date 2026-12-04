@@ -66,6 +66,14 @@ body {
   background-color: black;
   margin: auto;
 }
+@keyframes slide {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
 /* @media (prefers-color-scheme: dark) { */
 /*   :root { */
 /*     /* Template */
