@@ -1,0 +1,6 @@
+.seperator {
+  height: 20px;
+  background-image: url("../public/images/scenery/tile.jpg");
+  background-repeat: repeat-x;
+  background-size: contain;
+}

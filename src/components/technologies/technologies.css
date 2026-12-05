@@ -1,0 +1,195 @@
+#technologies {
+  position: relative;
+  padding-top: 15px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.tech-content {
+  max-width: 1024px;
+  height: 175px;
+  overflow: hidden;
+  font-size: 1.2rem;
+  color: #eee;
+}
+.section-title {
+  text-align: center;
+  font-size: var(--title-font-size);
+  margin-bottom: 5px;
+}
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 75%;
+  overflow: hidden;
+  display: flex;
+  > * {
+    flex: 0 0;
+  }
+}
+.group {
+  display: flex;
+  will-change: transform;
+  animation: slide 15s linear infinite;
+  gap: 20px;
+  padding-right: 20px;
+  text-align: center;
+  display: flex;
+  user-select: none;
+}
+.group > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.group div p {
+  height: 15%;
+}
+.group div img {
+  height: 79px; /* 175px * 0.75 * 0.6 */
+}
+.rating {
+  display: flex;
+  gap: 2px;
+  margin-top: 5px;
+  animation: textflicker 0.05s infinite alternate;
+}
+.rating div {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+.rating-4 div:last-of-type {
+  color: grey;
+}
+.rating-3 div:last-of-type,
+.rating-3 div:nth-of-type(4) {
+  color: grey;
+}
+.rating-2 div:last-of-type,
+.rating-2 div:nth-of-type(4),
+.rating-2 div:nth-of-type(3) {
+  color: grey;
+}
+.rating-1 div {
+  color: grey;
+}
+.rating-1 div:first-of-type {
+  color: #eee;
+}
+.shadow1,
+.shadow2 {
+  height: 175px;
+  width: 20%;
+  position: absolute;
+  top: 15px;
+  z-index: 1;
+}
+.shadow1 {
+  left: 0;
+  background: linear-gradient(90deg, black, black 10%, transparent);
+}
+.shadow2 {
+  right: 0;
+  background: linear-gradient(270deg, black, black 10%, transparent);
+}
+#skills-section {
+  margin-top: 15px;
+  max-width: 1024px;
+  text-align: center;
+}
+.skill {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-bottom: 5px;
+  max-width: 480px;
+  padding-left: 10px;
+}
+.skills {
+  display: grid;
+  text-align: left;
+  gap: 8px;
+  padding: 10px 0;
+  grid-template-columns: 1fr 1fr;
+  flex-direction: column;
+  margin-bottom: 5px;
+}
+.skills-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 2rem;
+}
+.subj {
+  font-size: 1.2rem;
+  width: calc(100% - 14px);
+  transition: transform 0.3s linear;
+  text-shadow: none;
+  animation: textflicker2 0.05s infinite alternate;
+  font-family: "Minecraft", "SuperMario85", sans-serif;
+}
+.skill-title {
+  font-size: 1.8rem;
+  transition: transform 0.3s linear;
+  z-index: 1;
+  animation: textflicker2 0.05s infinite alternate;
+}
+.fe {
+  color: springgreen;
+}
+.fe .subj {
+  color: lightgreen;
+}
+.be {
+  color: deepskyblue;
+}
+.be .subj {
+  color: lightblue;
+}
+.ml {
+  color: hotpink;
+}
+.ml .subj {
+  color: lightpink;
+}
+.skill-title:hover {
+  transform: scale(1.1);
+}
+.subj:hover {
+  transform: scale(1.1);
+}
+@media screen and (min-width: 768px) {
+  .tech-content {
+    height: 250px;
+    font-size: 1.5rem;
+  }
+  .group div img {
+    height: 112px; /* 250px * 0.75 * 0.6 */
+  }
+  .section-title {
+    font-size: 2.8rem;
+  }
+  .shadow1,
+  .shadow2 {
+    height: 250px;
+  }
+  .skill-title {
+    font-size: 2rem;
+  }
+  .subj {
+    font-size: 1.5rem;
+  }
+  .skill {
+    max-width: 550px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .shadow2 {
+    right: calc(50% - 513px);
+  }
+  .shadow1 {
+    left: calc(50% - 513px);
+  }
+}
