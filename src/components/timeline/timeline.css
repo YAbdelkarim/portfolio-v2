@@ -1,0 +1,115 @@
+#timeline {
+  position: relative;
+  padding-top: 15px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-width: 480px;
+  margin: auto;
+}
+.timeline-content {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  padding-left: 10px;
+  * {
+    margin-bottom: 3px;
+  }
+}
+.timeline-item-content {
+  display: flex;
+  width: 100%;
+  min-width: 300px;
+  gap: 10px;
+  align-items: center;
+  height: auto;
+  font-weight: 600;
+}
+.date {
+  color: palegoldenrod;
+  font-weight: 800;
+  text-shadow: none;
+  font-family: "Minecraft", "SuperMario85", sans-serif;
+  letter-spacing: 0.05rem;
+  font-size: 1.2rem;
+}
+.timeline-line-left {
+  width: 14px;
+  align-self: stretch;
+  min-height: 10px;
+}
+.timeline-line {
+  width: 6px;
+  margin: 0 auto;
+  background-color: orange;
+  height: 100%;
+}
+.timeline-item {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 14px);
+}
+.timeline-item-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  animation: textflicker2 0.05s infinite alternate;
+  font-family: "Minecraft", "SuperMario85", sans-serif;
+}
+.timeline-item-location {
+  color: lightblue;
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: "Orbitron", sans-serif;
+  animation: textflicker2 0.05s infinite alternate;
+  letter-spacing: 0.05rem;
+}
+.timeline-item-description {
+  padding-left: 14px;
+  font-size: 1rem;
+  font-family: "Orbitron", sans-serif;
+  text-shadow: none;
+  letter-spacing: 0.05rem;
+  padding-bottom: 5px;
+}
+@media screen and (min-width: 768px) {
+  #timeline {
+    max-width: 550px;
+  }
+  .timeline-item-description {
+    font-size: 1.2rem;
+  }
+}
+@media screen and (min-width: 1024px) {
+  #timeline {
+    width: 80%;
+    max-width: initial;
+    align-items: flex-start;
+    h2 {
+      margin: auto;
+    }
+  }
+  .timeline-item-content {
+    width: 50%;
+  }
+  .timeline-content {
+    max-width: 1100px;
+    position: relative;
+    padding-left: 0;
+    left: calc(50% - 7px);
+    margin: 0;
+  }
+  .every-other-item {
+    position: relative;
+    left: calc(-100% - 7px);
+    text-align: right;
+    .timeline-item-description {
+      padding-left: 0;
+      padding-right: 14px;
+    }
+  }
+  .every-other-date {
+    position: relative;
+    left: -241px;
+  }
+}

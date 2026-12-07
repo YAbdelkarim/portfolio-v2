@@ -3,6 +3,7 @@ import NavBar from "./components/navbar/navbar";
 import "./App.css";
 import Technologies from "./components/technologies/technologies";
 import Skills from "./components/skills/skills";
+import Timeline from "./components/timeline/timeline";
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         </section>
         <div className="seperator" />
         <div className="seperator" />
+        <Timeline />
       </main>
     </>
   );
