@@ -87,22 +87,22 @@ h2 {
 }
 @keyframes coin {
   0% {
-    content: url("../../../public/images/coins/coin_0002.png");
+    content: url("/images/coins/coin_0002.png");
   }
   24.99% {
-    content: url("../../../public/images/coins/coin_0002.png");
+    content: url("/images/coins/coin_0002.png");
   }
   25% {
-    content: url("../../../public/images/coins/coin_0003.png");
+    content: url("/images/coins/coin_0003.png");
   }
   49.99% {
-    content: url("../../../public/images/coins/coin_0003.png");
+    content: url("/images/coins/coin_0003.png");
   }
   50% {
-    content: url("../../../public/images/coins/coin_0001.png");
+    content: url("/images/coins/coin_0001.png");
   }
   100% {
-    content: url("../../../public/images/coins/coin_0001.png");
+    content: url("/images/coins/coin_0001.png");
   }
 }
 @keyframes textflicker {

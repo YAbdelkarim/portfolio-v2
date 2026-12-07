@@ -1,0 +1,100 @@
+#skills-section {
+  margin-top: 15px;
+  max-width: 1024px;
+  text-align: center;
+}
+.skill {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-bottom: 5px;
+  max-width: 480px;
+  padding-left: 10px;
+}
+.skills {
+  display: grid;
+  text-align: left;
+  gap: 8px;
+  padding: 10px 0;
+  grid-template-columns: 1fr 1fr;
+  flex-direction: column;
+  margin-bottom: 5px;
+}
+.skills-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 2rem;
+}
+.subj {
+  font-size: 1.2rem;
+  width: calc(100% - 14px);
+  transition: transform 0.3s linear;
+  text-shadow: none;
+  animation: textflicker2 0.05s infinite alternate;
+  font-family: "Minecraft", "SuperMario85", sans-serif;
+}
+.skill-title {
+  font-size: 1.8rem;
+  transition: transform 0.3s linear;
+  z-index: 1;
+  animation: textflicker2 0.05s infinite alternate;
+}
+.fe {
+  color: springgreen;
+}
+.fe .subj {
+  color: lightgreen;
+}
+.be {
+  color: deepskyblue;
+}
+.be .subj {
+  color: lightblue;
+}
+.ml {
+  color: hotpink;
+}
+.ml .subj {
+  color: lightpink;
+}
+.skill-title:hover {
+  transform: scale(1.1);
+}
+.subj:hover {
+  transform: scale(1.1);
+}
+@media screen and (min-width: 768px) {
+  .tech-content {
+    height: 250px;
+    font-size: 1.5rem;
+  }
+  .group div img {
+    height: 112px; /* 250px * 0.75 * 0.6 */
+  }
+  .section-title {
+    font-size: 2.8rem;
+  }
+  .shadow1,
+  .shadow2 {
+    height: 250px;
+  }
+  .skill-title {
+    font-size: 2rem;
+  }
+  .subj {
+    font-size: 1.5rem;
+  }
+  .skill {
+    max-width: 550px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .shadow2 {
+    right: calc(50% - 513px);
+  }
+  .shadow1 {
+    left: calc(50% - 513px);
+  }
+}

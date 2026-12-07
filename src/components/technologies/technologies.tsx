@@ -16,24 +16,22 @@ export default function Technologies() {
     { name: "PostgreSQL", rating: 5, logo: "postgre" },
   ];
   return (
-    <section id="technologies">
-      <div className="tech-content">
-        <h2 className="section-title">Technologies</h2>
-        <div className="shadow1"></div>
-        <div className="carousel">
-          <div className="group">
-            {technologiesDetails.map((tech) => (
-              <Tech key={tech.name + "1"} name={tech.name} rating={tech.rating} logo={tech.logo} />
-            ))}
-          </div>
-          <div aria-hidden className="group">
-            {technologiesDetails.map((tech) => (
-              <Tech key={tech.name + "2"} name={tech.name} rating={tech.rating} logo={tech.logo} />
-            ))}
-          </div>
+    <div className="tech-content">
+      <h2 className="section-title">Technologies</h2>
+      <div className="shadow1"></div>
+      <div className="carousel">
+        <div className="group">
+          {technologiesDetails.map((tech) => (
+            <Tech key={tech.name + "1"} name={tech.name} rating={tech.rating} logo={tech.logo} />
+          ))}
         </div>
-        <div className="shadow2"></div>
+        <div aria-hidden className="group">
+          {technologiesDetails.map((tech) => (
+            <Tech key={tech.name + "2"} name={tech.name} rating={tech.rating} logo={tech.logo} />
+          ))}
+        </div>
       </div>
-    </section>
+      <div className="shadow2"></div>
+    </div>
   );
 }
