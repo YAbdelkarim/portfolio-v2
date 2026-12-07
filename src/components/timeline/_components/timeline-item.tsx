@@ -1,4 +1,16 @@
-export default function TimelineItem({ date, title, location, description, index }) {
+export default function TimelineItem({
+  date,
+  title,
+  location,
+  description,
+  index,
+}: {
+  date: string;
+  title: string;
+  location: string;
+  description: string;
+  index: number;
+}) {
   return (
     <>
       <div className="timeline-item-content">
