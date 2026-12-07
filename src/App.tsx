@@ -4,6 +4,7 @@ import "./App.css";
 import Technologies from "./components/technologies/technologies";
 import Skills from "./components/skills/skills";
 import Timeline from "./components/timeline/timeline";
+import Contact from "./components/contact/contact";
 
 function App() {
   return (
@@ -22,6 +23,11 @@ function App() {
         <div className="seperator" />
         <div className="seperator" />
         <Timeline />
+        <div className="seperator" />
+        <div className="seperator" />
+        <footer>
+          <Contact />
+        </footer>
       </main>
     </>
   );

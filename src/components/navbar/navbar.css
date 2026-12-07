@@ -50,7 +50,7 @@ h2 {
 }
 .coin {
   height: 1.4rem;
-  content: url("../../../public/images/coins/coin_0001.png");
+  content: url("/images/coins/coin_0001.png");
   animation: coin 0.8s infinite linear;
   image-rendering: pixelated;
 }

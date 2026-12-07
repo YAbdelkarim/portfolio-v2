@@ -1,0 +1,62 @@
+#contact {
+  position: relative;
+  padding-top: 15px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.amiagf-label {
+  font-family: "Minecraft", "SuperMario85", sans-serif;
+  font-size: 1.4rem;
+  animation: textflicker2 0.05s infinite alternate;
+  text-align: center;
+  color: lightgreen;
+}
+.amiagf-para {
+  font-family: "Minecraft", "SuperMario85", sans-serif;
+  text-shadow: none;
+  font-size: 1.1rem;
+  text-align: center;
+  max-width: 600px;
+  margin: 5px auto;
+  color: #eee;
+  width: 95%;
+}
+.amiagf-area {
+  margin-bottom: 20px;
+  width: 80%;
+  height: 80px;
+  max-width: 600px;
+  font-size: 1.3rem;
+  cursor: wait;
+}
+.icons {
+  height: 50px;
+  display: flex;
+  width: 90%;
+  margin: auto;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 600px;
+  margin-bottom: 50px;
+  justify-content: space-evenly;
+  a {
+    color: #eee;
+  }
+  i {
+    font-size: 1.5rem;
+    animation: textflicker 0.05s infinite alternate;
+  }
+}
+@media screen and (min-width: 768px) {
+  .amiagf-area {
+    font-size: 1.2rem;
+  }
+  .amiagf-para {
+    font-size: 1.2rem;
+  }
+  .amiagf-label {
+    font-size: 1.6rem;
+  }
+}
