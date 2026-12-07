@@ -109,7 +109,9 @@
     }
   }
   .every-other-date {
+    text-align: right;
     position: relative;
-    left: -241px;
+    width: 205px;
+    left: -236px;
   }
 }
