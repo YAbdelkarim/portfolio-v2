@@ -1,0 +1,42 @@
+button {
+  cursor: pointer;
+  position: relative;
+  text-decoration: none;
+  color: #eee;
+  height: 40%;
+  aspect-ratio: 1/1;
+  padding: 0 5px;
+  background: linear-gradient(#7e7e7e, #3a3a3a);
+  box-shadow:
+    0.06rem 0 0.06rem #ea36af,
+    -0.125rem 0 0.06rem #75fa69;
+  animation: borderflicker 0.01s infinite alternate;
+  img {
+    position: absolute;
+    left: 2.5px;
+    top: 2.5px;
+    height: 75%;
+    aspect-ratio: 1/1;
+    image-rendering: pixelated;
+  }
+}
+@media screen and (min-width: 500px) {
+  button {
+    height: 50%;
+    font-size: 1.2rem;
+    img {
+      height: calc(75% + 3px);
+    }
+  }
+}
+@media screen and (min-width: 768px) {
+  button {
+    font-size: 1.3rem;
+    padding: 0 10px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .nav-link {
+    font-size: 1.5rem;
+  }
+}

@@ -1,4 +1,5 @@
 import "./navbar.css";
+import ColorSwitcher from "./_components/color-switcher/color-switcher";
 
 export default function NavBar() {
   return (
@@ -8,7 +9,7 @@ export default function NavBar() {
           <div className="top-text">
             <div className="score">Youssef</div>
             <div className="coins"></div>
-            <div className="world">WORLD</div>
+            <div className="world">World</div>
           </div>
           <div className="bottom-text">
             <div className="score"></div>
@@ -33,6 +34,9 @@ export default function NavBar() {
             <a href="#contact" className="nav-link">
               Contact
             </a>
+          </li>
+          <li>
+            <ColorSwitcher />
           </li>
         </ul>
       </div>
