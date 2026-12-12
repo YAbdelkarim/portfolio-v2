@@ -1,7 +1,14 @@
+import { useRef } from "react";
 import "./navbar.css";
 import ColorSwitcher from "./_components/color-switcher/color-switcher";
 
 export default function NavBar() {
+  const worldNumber = useRef(null);
+  const toggleWorldNumber = (value: string) => {
+    if (worldNumber.current) {
+      worldNumber.current.textContent = value;
+    }
+  };
   return (
     <nav id="navbar">
       <div className="navbar-content">
@@ -16,7 +23,9 @@ export default function NavBar() {
             <div className="coins">
               <img className="coin" /> ×25
             </div>
-            <div className="world">1-1</div>
+            <div className="world">
+              1-<span id="world-number" ref={worldNumber}></span>
+            </div>
           </div>
         </div>
         <ul>
@@ -36,7 +45,7 @@ export default function NavBar() {
             </a>
           </li>
           <li>
-            <ColorSwitcher />
+            <ColorSwitcher toggleWorldNumber={toggleWorldNumber} />
           </li>
         </ul>
       </div>
