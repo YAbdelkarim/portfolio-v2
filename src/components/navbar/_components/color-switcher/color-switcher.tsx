@@ -1,7 +1,8 @@
 import { useState } from "react";
 import "./color-switcher.css";
 export default function ColorSwitcher() {
-  const [currTheme, setCurrTheme] = useState("dark");
+  const darkModeMql = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
+  const [currTheme, setCurrTheme] = useState(darkModeMql && darkModeMql.matches ? "dark" : "light");
   const handleClick = () => {
     document.documentElement.style.colorScheme = currTheme === "dark" ? "light" : "dark";
     setCurrTheme(currTheme === "dark" ? "light" : "dark");

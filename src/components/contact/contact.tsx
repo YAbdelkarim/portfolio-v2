@@ -11,9 +11,12 @@ export default function Contact() {
           good fit I am for it.
         </p>
       </label>
-      <textarea id="am-i-a-good-fit" className="amiagf-area" disabled>
-        Under Construction
-      </textarea>
+      <textarea
+        id="am-i-a-good-fit"
+        className="amiagf-area"
+        defaultValue="Under Construction..."
+        disabled
+      ></textarea>
       <div className="icons">
         <a href="https://codeberg.org/Youssie" target="_blank">
           <i className="fa-brands fa-codeberg"></i>
