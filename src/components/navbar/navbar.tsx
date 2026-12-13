@@ -5,8 +5,9 @@ import ColorSwitcher from "./_components/color-switcher/color-switcher";
 export default function NavBar() {
   const worldNumber = useRef(null);
   const toggleWorldNumber = (value: string) => {
-    if (worldNumber.current) {
-      worldNumber.current.textContent = value;
+    const worldNumberEl = worldNumber.current as HTMLSpanElement;
+    if (worldNumberEl) {
+      worldNumberEl.textContent = value;
     }
   };
   return (
