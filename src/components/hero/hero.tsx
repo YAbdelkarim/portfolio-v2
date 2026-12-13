@@ -3,30 +3,31 @@ import "./hero.css";
 export default function Hero() {
   return (
     <section id="hero">
+      <div className="ceiling"></div>
       <div className="clouds-carousel cloud-1">
         <div className="cloud-group cloud-group-1">
-          <img className="cloud" src="./images/scenery/Cloud1.png" alt="" />
+          <img className="cloud cloud-1-img" alt="" />
         </div>
         <div className="cloud-group cloud-group-1">
-          <img className="cloud" src="./images/scenery/Cloud1.png" />
+          <img className="cloud cloud-1-img" />
         </div>
       </div>
       <div className="clouds-carousel cloud-2">
         <div className="cloud-group cloud-group-2">
-          <img className="cloud" src="./images/scenery/Cloud2.png" />
-          <img className="cloud" src="./images/scenery/Cloud1.png" />
+          <img className="cloud cloud-2-img" />
+          <img className="cloud cloud-1-img" />
         </div>
         <div className="cloud-group cloud-group-2">
-          <img className="cloud" src="./images/scenery/Cloud2.png" />
-          <img className="cloud" src="./images/scenery/Cloud1.png" />
+          <img className="cloud cloud-2-img" />
+          <img className="cloud cloud-1-img" />
         </div>
       </div>
       <div className="clouds-carousel cloud-3">
         <div className="cloud-group cloud-group-3">
-          <img className="cloud" src="./images/scenery/Cloud1.png" />
+          <img className="cloud cloud-1-img" />
         </div>
         <div className="cloud-group cloud-group-3">
-          <img className="cloud" src="./images/scenery/Cloud1.png" />
+          <img className="cloud cloud-1-img" />
         </div>
       </div>
       <h1>
@@ -42,14 +43,14 @@ export default function Hero() {
         </span>
       </p>
       <div className="blocks">
-        <img className="block" src="./images/scenery/brickBlock.png" />
+        <img className="block" />
         <img className="questionBlock" />
-        <img className="block" src="./images/scenery/brickBlock.png" />
+        <img className="block" />
       </div>
-      <img className="bush" src="./images/scenery/bush.png" />
+      <img className="bush" />
       <img className="pipe" src="./images/scenery/Pipe.png" />
-      <img className="mountain" src="./images/scenery/mountain.png" />
-      <img className="bush2" src="./images/scenery/bush2.png" />
+      <img className="mountain" />
+      <img className="bush2" />
       <div className="character">
         <img className="mario" />
       </div>
@@ -59,6 +60,10 @@ export default function Hero() {
       <div className="character">
         <div className="hundred"></div>
       </div>
+      <div
+        className="seperator"
+        style={{ width: "100%", position: "absolute", bottom: "0px" }}
+      ></div>
     </section>
   );
 }

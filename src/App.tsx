@@ -15,7 +15,6 @@ function App() {
       <main>
         <Hero />
         <div className="seperator" />
-        <div className="seperator" />
         <section id="technologies">
           <Technologies />
           <Skills />

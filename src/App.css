@@ -1,6 +1,10 @@
 .seperator {
-  height: 20px;
-  background-image: url("/images/scenery/tile.jpg");
+  height: 35px;
+  background-image: light-dark(
+    url("/images/scenery/tile.png"),
+    url("/images/scenery/tile_night.png")
+  );
   background-repeat: repeat-x;
   background-size: contain;
+  image-rendering: pixelated;
 }

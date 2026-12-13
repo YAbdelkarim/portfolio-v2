@@ -87,11 +87,17 @@
 }
 .shadow1 {
   left: 0;
-  background: linear-gradient(90deg, black, black 10%, transparent);
+  background: light-dark(
+    linear-gradient(90deg, #5c94fc, #5c94fc 10%, transparent),
+    linear-gradient(90deg, black, black 10%, transparent)
+  );
 }
 .shadow2 {
   right: 0;
-  background: linear-gradient(270deg, black, black 10%, transparent);
+  background: light-dark(
+    linear-gradient(270deg, #5c94fc, #5c94fc 10%, transparent),
+    linear-gradient(270deg, black, black 10%, transparent)
+  );
 }
 #skills-section {
   margin-top: 15px;
