@@ -1,8 +1,8 @@
 .seperator {
   height: 35px;
   background-image: light-dark(
-    url("/images/scenery/tile.png"),
-    url("/images/scenery/tile_night.png")
+    url("./assets/images/scenery/tile.png"),
+    url("./assets/images/scenery/tile_night.png")
   );
   background-repeat: repeat-x;
   background-size: contain;

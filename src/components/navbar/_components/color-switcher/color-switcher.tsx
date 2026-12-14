@@ -14,11 +14,7 @@ export default function ColorSwitcher({ toggleWorldNumber }: { toggleWorldNumber
   };
   return (
     <button type="button">
-      <img
-        src={`./images/${currTheme == "dark" ? "sun" : "moon"}.png`}
-        aria-hidden
-        onClick={handleClick}
-      />
+      <img className="switcher-logo" aria-hidden onClick={handleClick} />
     </button>
   );
 }

@@ -1,3 +1,9 @@
+:root {
+  --theme-switcher-logo: light-dark(
+    url(./images/moon.png),
+    url(./images/sun.png)
+  );
+}
 button {
   cursor: pointer;
   position: relative;
@@ -19,6 +25,9 @@ button {
     aspect-ratio: 1/1;
     image-rendering: pixelated;
   }
+}
+.switcher-logo {
+  content: var(--theme-switcher-logo);
 }
 @media screen and (min-width: 500px) {
   button {

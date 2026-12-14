@@ -48,7 +48,7 @@ export default function Hero() {
         <img className="block" />
       </div>
       <img className="bush" />
-      <img className="pipe" src="./images/scenery/Pipe.png" />
+      <img className="pipe" />
       <img className="mountain" />
       <img className="bush2" />
       <div className="character">
