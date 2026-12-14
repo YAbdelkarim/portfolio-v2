@@ -25,7 +25,7 @@ export default function NavBar() {
           <div className="bottom-text">
             <div className="score"></div>
             <div className="coins">
-              <img className="coin" /> ×25
+              <img className="coin" /> ×26
             </div>
             <div className="world">
               1-<span id="world-number" ref={worldNumber}></span>
