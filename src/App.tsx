@@ -8,21 +8,19 @@ import Contact from "./components/contact/contact";
 import { useEffect, useState } from "react";
 
 function App() {
-  const [isReady, setIsReady] = useState(document.readyState === "complete");
+  const [isLoaded, setIsLoaded] = useState(() => document.readyState === "complete");
 
   useEffect(() => {
-    if (document.readyState === "complete") {
-      setIsReady(true);
-      return;
-    }
-    const handleLoad = () => setIsReady(true);
+    if (isLoaded) return;
 
+    const handleLoad = () => setIsLoaded(true);
     window.addEventListener("load", handleLoad);
-    return () => window.removeEventListener("load", handleLoad);
-  }, []);
 
-  if (!isReady) {
-    return <div style={{ height: "100vh", display: "grid", placeItems: "center" }}>Loading...</div>;
+    return () => window.removeEventListener("load", handleLoad);
+  }, [isLoaded]);
+
+  if (!isLoaded) {
+    return <div className="loader">Loading...</div>;
   }
   return (
     <>
