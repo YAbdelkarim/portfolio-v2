@@ -42,7 +42,7 @@
 .timeline-line {
   width: 6px;
   margin: 0 auto;
-  background-color: orange;
+  background-color: light-dark(#ff9900, #1b6791);
   height: 100%;
 }
 .timeline-item {
@@ -57,7 +57,7 @@
   font-family: "Minecraft", "SuperMario85", sans-serif;
 }
 .timeline-item-location {
-  color: lightblue;
+  color: light-dark(gold, lightblue);
   font-size: 1.5rem;
   font-weight: 800;
   font-family: "Orbitron", sans-serif;
@@ -71,6 +71,22 @@
   text-shadow: none;
   letter-spacing: 0.05rem;
   padding-bottom: 5px;
+}
+.timeline-cloud {
+  position: absolute;
+  display: none;
+  height: 70px;
+  image-rendering: pixelated;
+}
+.star {
+  position: absolute;
+  display: none;
+  image-rendering: pixelated;
+}
+.turtle-wings {
+  position: absolute;
+  display: none;
+  image-rendering: pixelated;
 }
 @media screen and (min-width: 768px) {
   #timeline {
@@ -113,5 +129,79 @@
     position: relative;
     width: 215px;
     left: -246px;
+  }
+  .star {
+    display: inline-block;
+  }
+  .star-1 {
+    content: light-dark(url(../hero/images/star2.png), url());
+    left: 15%;
+    top: 120px;
+    height: 15px;
+  }
+  .star-2 {
+    content: light-dark(url(../hero/images/star2.png), url());
+    left: 20%;
+    top: 140px;
+    height: 15px;
+  }
+  .star-3 {
+    content: light-dark(url(../hero/images/star.png), url());
+    left: 17%;
+    top: 150px;
+    height: 20px;
+  }
+  .timeline-cloud {
+    display: inline-block;
+  }
+  .timeline-cloud-1 {
+    content: light-dark(url(../hero/images/Cloud1.png), url());
+    left: 10%;
+    top: 730px;
+  }
+  .timeline-cloud-2 {
+    content: light-dark(url(../hero/images/Cloud1.png), url());
+    left: 25%;
+    top: 650px;
+  }
+  .timeline-cloud-3 {
+    content: light-dark(url(../hero/images/Cloud2.png), url());
+    top: 420px;
+    right: 5%;
+  }
+  .timeline-cloud-4 {
+    content: light-dark(url(../hero/images/Cloud1.png), url());
+    top: 350px;
+    right: 20%;
+  }
+  .turtle-wings {
+    display: inline-block;
+    content: light-dark(url(../../assets/images/turtle_wings_0001.png), url());
+    top: 0;
+    right: 3%;
+    top: 850px;
+    height: 70px;
+    transform: scaleX(-1);
+    animation:
+      fly 4s ease-in-out infinite,
+      flap 0.3s linear infinite;
+  }
+}
+@keyframes fly {
+  0% {
+  }
+  50% {
+    top: 750px;
+  }
+  100% {
+  }
+}
+@keyframes flap {
+  0% {
+  }
+  50% {
+    content: light-dark(url(../../assets/images/turtle_wings_0002.png), url());
+  }
+  100% {
   }
 }

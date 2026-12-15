@@ -2,6 +2,7 @@
   margin-top: 15px;
   max-width: 1024px;
   text-align: center;
+  position: relative;
 }
 .skill {
   width: 100vw;
@@ -48,10 +49,10 @@
   color: lightgreen;
 }
 .be {
-  color: deepskyblue;
+  color: light-dark(gold, deepskyblue);
 }
 .be .subj {
-  color: lightblue;
+  color: light-dark(palegoldenrod, lightblue);
 }
 .ml {
   color: hotpink;

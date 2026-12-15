@@ -33,6 +33,14 @@ function App() {
         <section id="technologies">
           <Technologies />
           <Skills />
+          <img className="big-platform" aria-hidden />
+          <img className="upper-platform" aria-hidden />
+          <img className="thin-platform" aria-hidden />
+          <img className="big-coin coin-1" aria-hidden />
+          <img className="big-coin coin-2" aria-hidden />
+          <img className="big-coin coin-3" aria-hidden />
+          <img className="big-coin coin-4" aria-hidden />
+          <img className="turtle" aria-hidden />
         </section>
         <div className="seperator" />
         <div className="seperator" />

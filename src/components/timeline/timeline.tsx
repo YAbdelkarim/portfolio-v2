@@ -47,6 +47,14 @@ export default function Timeline() {
   ];
   return (
     <section id="timeline">
+      <img className="star star-1" aria-hidden />
+      <img className="star star-2" aria-hidden />
+      <img className="star star-3" aria-hidden />
+      <img className="timeline-cloud timeline-cloud-1" aria-hidden />
+      <img className="timeline-cloud timeline-cloud-2" aria-hidden />
+      <img className="timeline-cloud timeline-cloud-3" aria-hidden />
+      <img className="timeline-cloud timeline-cloud-4" aria-hidden />
+      <img className="turtle-wings" aria-hidden />
       <h2 className="section-title">Timeline</h2>
       <div className="timeline-content">
         <div className="timeline-item-content">

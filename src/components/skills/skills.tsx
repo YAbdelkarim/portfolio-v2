@@ -1,3 +1,4 @@
+import "./skills.css";
 export default function Skills() {
   const frontEnd = ["HTML", "CSS", "JavaScript", "TypeScript", "React", "NextJS", "Angular"];
   const backEnd = [
