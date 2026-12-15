@@ -38,7 +38,7 @@ export default function Timeline() {
         "Engineered robust Web APIs and optimized data retrieval pipelines, while building an in-house automation tool.",
     },
     {
-      date: "Mar 2026 - Current",
+      date: "Mar 2026 - Sep 2026",
       title: "Frontend Developer",
       location: "Manzel.AI",
       description:
