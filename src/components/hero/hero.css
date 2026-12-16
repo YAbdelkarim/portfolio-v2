@@ -19,7 +19,7 @@
   aspect-ratio: 1/1;
   width: 100%;
   background-image: light-dark(
-    url(),
+    none,
     url("./images/brick_night.png")
   );
   background-repeat: repeat-x;
@@ -53,10 +53,10 @@
   top: 30%;
 }
 .cloud-1-img {
-  content: light-dark(url("./images/Cloud1.png"), url());
+  content: light-dark(url("./images/Cloud1.png"), none);
 }
 .cloud-2-img {
-  content: light-dark(url("./images/Cloud2.png"), url());
+  content: light-dark(url("./images/Cloud2.png"), none);
 }
 .clouds-carousel {
   width: 100%;
@@ -137,14 +137,14 @@ main p {
   bottom: 35px;
   left: 50%;
   height: 6.5%;
-  content: light-dark(url("./images/mountain.png"), url());
+  content: light-dark(url("./images/mountain.png"), none);
 }
 .bush {
   position: absolute;
   bottom: 35px;
   left: 20%;
   height: 5.5%;
-  content: light-dark(url("./images/bush.png"), url());
+  content: light-dark(url("./images/bush.png"), none);
 }
 .bush2 {
   position: absolute;
@@ -152,7 +152,7 @@ main p {
   left: 75%;
   height: 5.5%;
   display: none;
-  content: light-dark(url("./images/bush2.png"), url());
+  content: light-dark(url("./images/bush2.png"), none);
 }
 .character {
   position: absolute;

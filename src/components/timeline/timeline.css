@@ -134,19 +134,19 @@
     display: inline-block;
   }
   .star-1 {
-    content: light-dark(url(../hero/images/star2.png), url());
+    content: light-dark(url(../hero/images/star2.png), none);
     left: 15%;
     top: 120px;
     height: 15px;
   }
   .star-2 {
-    content: light-dark(url(../hero/images/star2.png), url());
+    content: light-dark(url(../hero/images/star2.png), none);
     left: 20%;
     top: 140px;
     height: 15px;
   }
   .star-3 {
-    content: light-dark(url(../hero/images/star.png), url());
+    content: light-dark(url(../hero/images/star.png), none);
     left: 17%;
     top: 150px;
     height: 20px;
@@ -155,28 +155,28 @@
     display: inline-block;
   }
   .timeline-cloud-1 {
-    content: light-dark(url(../hero/images/Cloud1.png), url());
+    content: light-dark(url(../hero/images/Cloud1.png), none);
     left: 10%;
     top: 730px;
   }
   .timeline-cloud-2 {
-    content: light-dark(url(../hero/images/Cloud1.png), url());
+    content: light-dark(url(../hero/images/Cloud1.png), none);
     left: 25%;
     top: 650px;
   }
   .timeline-cloud-3 {
-    content: light-dark(url(../hero/images/Cloud2.png), url());
+    content: light-dark(url(../hero/images/Cloud2.png), none);
     top: 420px;
     right: 5%;
   }
   .timeline-cloud-4 {
-    content: light-dark(url(../hero/images/Cloud1.png), url());
+    content: light-dark(url(../hero/images/Cloud1.png), none);
     top: 350px;
     right: 20%;
   }
   .turtle-wings {
     display: inline-block;
-    content: light-dark(url(../../assets/images/turtle_wings_0001.png), url());
+    content: light-dark(url(../../assets/images/turtle_wings_0001.png), none);
     top: 0;
     right: 3%;
     top: 850px;
@@ -200,7 +200,7 @@
   0% {
   }
   50% {
-    content: light-dark(url(../../assets/images/turtle_wings_0002.png), url());
+    content: light-dark(url(../../assets/images/turtle_wings_0002.png), none);
   }
   100% {
   }

@@ -9,7 +9,7 @@
   image-rendering: pixelated;
 }
 .big-coin {
-  content: light-dark(url(./assets/animations/coins/big_coins_0001.png), url());
+  content: light-dark(url(./assets/animations/coins/big_coins_0001.png), none);
   position: absolute;
   height: 40px;
   aspect-ratio: 10/13;
@@ -24,7 +24,7 @@
     bottom: 400px;
   }
   .thin-platform {
-    content: light-dark(url(./assets/images/scenery/thin_platform.png), url());
+    content: light-dark(url(./assets/images/scenery/thin_platform.png), none);
     position: absolute;
     right: 5%;
     bottom: 0;
@@ -50,7 +50,7 @@
     left: calc(1% + 185px);
   }
   .upper-platform {
-    content: light-dark(url(./assets/images/scenery/upper_platform.png), url());
+    content: light-dark(url(./assets/images/scenery/upper_platform.png), none);
     position: absolute;
     left: 1%;
     bottom: 0;
@@ -82,7 +82,7 @@
     left: calc(9% + 185px);
   }
   .big-platform {
-    content: light-dark(url(./assets/images/scenery/big_platform.png), url());
+    content: light-dark(url(./assets/images/scenery/big_platform.png), none);
     z-index: -1;
     position: absolute;
     left: 3%;
@@ -97,7 +97,7 @@
   }
   .turtle {
     position: absolute;
-    content: light-dark(url(./assets/images/turtle_0001.png), url());
+    content: light-dark(url(./assets/images/turtle_0001.png), none);
     left: 3%;
     bottom: 350px;
     z-index: 1;
@@ -127,7 +127,7 @@
   0% {
   }
   50% {
-    content: light-dark(url(./assets/images/turtle_0002.png), url());
+    content: light-dark(url(./assets/images/turtle_0002.png), none);
   }
   100% {
   }
@@ -136,37 +136,37 @@
   0% {
     content: light-dark(
       url("./assets/animations/coins/big_coins_0001.png"),
-      url() /* url("./assets/animations/coins/big_coins_night_0001.png") */
+      none /* url("./assets/animations/coins/big_coins_night_0001.png") */
     );
   }
   24.99% {
     content: light-dark(
       url("./assets/animations/coins/big_coins_0001.png"),
-      url() /* url("./assets/animations/coins/big_coins_night_0001.png") */
+      none /* url("./assets/animations/coins/big_coins_night_0001.png") */
     );
   }
   25% {
     content: light-dark(
       url("./assets/animations/coins/big_coins_0003.png"),
-      url() /* url("./assets/animations/coins/big_coins_night_0003.png") */
+      none /* url("./assets/animations/coins/big_coins_night_0003.png") */
     );
   }
   49.99% {
     content: light-dark(
       url("./assets/animations/coins/big_coins_0003.png"),
-      url() /* url("./assets/animations/coins/big_coins_night_0003.png") */
+      none /* url("./assets/animations/coins/big_coins_night_0003.png") */
     );
   }
   50% {
     content: light-dark(
       url("./assets/animations/coins/big_coins_0002.png"),
-      url() /* url("./assets/animations/coins/big_coins_night_0002.png") */
+      none /* url("./assets/animations/coins/big_coins_night_0002.png") */
     );
   }
   100% {
     content: light-dark(
       url("./assets/animations/coins/big_coins_0002.png"),
-      url() /* url("./assets/animations/coins/big_coins_night_0002.png") */
+      none /* url("./assets/animations/coins/big_coins_night_0002.png") */
     );
   }
 }
