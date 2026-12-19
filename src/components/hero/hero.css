@@ -18,10 +18,7 @@
   height: 40px;
   aspect-ratio: 1/1;
   width: 100%;
-  background-image: light-dark(
-    none,
-    url("./images/brick_night.png")
-  );
+  background-image: light-dark(none, url("./images/brick_night.png"));
   background-repeat: repeat-x;
   background-size: contain;
   image-rendering: pixelated;
@@ -53,10 +50,10 @@
   top: 30%;
 }
 .cloud-1-img {
-  content: light-dark(url("./images/Cloud1.png"), none);
+  content: light-dark(url("../../assets/images/scenery/Cloud1.png"), none);
 }
 .cloud-2-img {
-  content: light-dark(url("./images/Cloud2.png"), none);
+  content: light-dark(url("../../assets/images/scenery/Cloud2.png"), none);
 }
 .clouds-carousel {
   width: 100%;
@@ -119,8 +116,8 @@ main p {
 .questionBlock {
   height: 90%;
   content: light-dark(
-    url("../../assets/animations/question-block/questionMarkBlock_0001.png"),
-    url("../../assets/animations/question-block/questionMarkBlock_0001_night.png")
+    url("./animations/question-block/questionMarkBlock_0001.png"),
+    url("./animations/question-block/questionMarkBlock_0001_night.png")
   );
   animation: questionBlock 0.8s infinite linear;
 }
@@ -216,7 +213,7 @@ main p {
   0% {
     transform: translateX(var(--pipe-exit-x));
     bottom: 0;
-    content: url("../../assets/animations/mario/Stand.png");
+    content: url("./animations/mario/Stand.png");
   }
   4% {
     bottom: 0;
@@ -225,12 +222,12 @@ main p {
     bottom: 40%;
   }
   23.99% {
-    content: url("../../assets/animations/mario/Stand.png");
+    content: url("./animations/mario/Stand.png");
   }
   24% {
     transform: translateX(var(--pipe-exit-x));
     bottom: 40%;
-    content: url("../../assets/animations/mario/Jump.png");
+    content: url("./animations/mario/Jump.png");
   }
   27% {
     bottom: 46%;
@@ -242,45 +239,45 @@ main p {
     bottom: 30%;
   }
   32.99% {
-    content: url("../../assets/animations/mario/Jump.png");
+    content: url("./animations/mario/Jump.png");
   }
   33% {
     transform: translateX(var(--land-x));
     bottom: 0;
-    content: url("../../assets/animations/mario/Run_0001.png");
+    content: url("./animations/mario/Run_0001.png");
   }
   36.5% {
-    content: url("../../assets/animations/mario/Run_0002.png");
+    content: url("./animations/mario/Run_0002.png");
   }
   40% {
-    content: url("../../assets/animations/mario/Run_0003.png");
+    content: url("./animations/mario/Run_0003.png");
   }
   43.5% {
-    content: url("../../assets/animations/mario/Run_0002.png");
+    content: url("./animations/mario/Run_0002.png");
   }
   47% {
-    content: url("../../assets/animations/mario/Run_0001.png");
+    content: url("./animations/mario/Run_0001.png");
   }
   50.5% {
-    content: url("../../assets/animations/mario/Run_0002.png");
+    content: url("./animations/mario/Run_0002.png");
   }
   54% {
-    content: url("../../assets/animations/mario/Run_0003.png");
+    content: url("./animations/mario/Run_0003.png");
   }
   57.5% {
-    content: url("../../assets/animations/mario/Run_0002.png");
+    content: url("./animations/mario/Run_0002.png");
   }
   61% {
-    content: url("../../assets/animations/mario/Run_0001.png");
+    content: url("./animations/mario/Run_0001.png");
   }
   64.5% {
-    content: url("../../assets/animations/mario/Run_0002.png");
+    content: url("./animations/mario/Run_0002.png");
   }
   67.99% {
-    content: url("../../assets/animations/mario/Run_0002.png");
+    content: url("./animations/mario/Run_0002.png");
   }
   68% {
-    content: url("../../assets/animations/mario/Jump.png");
+    content: url("./animations/mario/Jump.png");
     bottom: 0;
   }
   71.5% {
@@ -314,17 +311,17 @@ main p {
     bottom: 16%;
   }
   90.49% {
-    content: url("../../assets/animations/mario/Jump.png");
+    content: url("./animations/mario/Jump.png");
   }
   90.5% {
-    content: url("../../assets/animations/mario/Run_0003.png");
+    content: url("./animations/mario/Run_0003.png");
     bottom: 0;
   }
   94% {
-    content: url("../../assets/animations/mario/Run_0002.png");
+    content: url("./animations/mario/Run_0002.png");
   }
   97.5% {
-    content: url("../../assets/animations/mario/Run_0001.png");
+    content: url("./animations/mario/Run_0001.png");
   }
   100% {
     transform: translateX(100vw);
@@ -334,174 +331,174 @@ main p {
   0% {
     transform: translateX(120vw);
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   32.99% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   33% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   36% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   39% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   42% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   45% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   48% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   51% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   54% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   57% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   60% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   63% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   66% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   69% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   72% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   75% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   78% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0001.png"),
-      url("../../assets/animations/goomba/goomba_0001_night.png")
+      url("./animations/goomba/goomba_0001.png"),
+      url("./animations/goomba/goomba_0001_night.png")
     );
   }
   81% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   82.39% {
     content: light-dark(
-      url("../../assets/animations/goomba/goomba_0002.png"),
-      url("../../assets/animations/goomba/goomba_0002_night.png")
+      url("./animations/goomba/goomba_0002.png"),
+      url("./animations/goomba/goomba_0002_night.png")
     );
   }
   82.4% {
     transform: translateX(var(--stomp-x));
     content: light-dark(
-      url("../../assets/animations/goomba/squish.png"),
-      url("../../assets/animations/goomba/squish_night.png")
+      url("./animations/goomba/squish.png"),
+      url("./animations/goomba/squish_night.png")
     );
   }
   100% {
     transform: translateX(var(--stomp-x));
     content: light-dark(
-      url("../../assets/animations/goomba/squish.png"),
-      url("../../assets/animations/goomba/squish_night.png")
+      url("./animations/goomba/squish.png"),
+      url("./animations/goomba/squish_night.png")
     );
   }
 }
 @keyframes questionBlock {
   0% {
     content: light-dark(
-      url("../../assets/animations/question-block/questionMarkBlock_0001.png"),
-      url("../../assets/animations/question-block/questionMarkBlock_0001_night.png")
+      url("./animations/question-block/questionMarkBlock_0001.png"),
+      url("./animations/question-block/questionMarkBlock_0001_night.png")
     );
   }
   24.99% {
     content: light-dark(
-      url("../../assets/animations/question-block/questionMarkBlock_0001.png"),
-      url("../../assets/animations/question-block/questionMarkBlock_0001_night.png")
+      url("./animations/question-block/questionMarkBlock_0001.png"),
+      url("./animations/question-block/questionMarkBlock_0001_night.png")
     );
   }
   25% {
     content: light-dark(
-      url("../../assets/animations/question-block/questionMarkBlock_0002.png"),
-      url("../../assets/animations/question-block/questionMarkBlock_0002_night.png")
+      url("./animations/question-block/questionMarkBlock_0002.png"),
+      url("./animations/question-block/questionMarkBlock_0002_night.png")
     );
   }
   49.99% {
     content: light-dark(
-      url("../../assets/animations/question-block/questionMarkBlock_0002.png"),
-      url("../../assets/animations/question-block/questionMarkBlock_0002_night.png")
+      url("./animations/question-block/questionMarkBlock_0002.png"),
+      url("./animations/question-block/questionMarkBlock_0002_night.png")
     );
   }
   50% {
     content: light-dark(
-      url("../../assets/animations/question-block/questionMarkBlock_0003.png"),
-      url("../../assets/animations/question-block/questionMarkBlock_0003_night.png")
+      url("./animations/question-block/questionMarkBlock_0003.png"),
+      url("./animations/question-block/questionMarkBlock_0003_night.png")
     );
   }
   100% {
     content: light-dark(
-      url("../../assets/animations/question-block/questionMarkBlock_0003.png"),
-      url("../../assets/animations/question-block/questionMarkBlock_0003_night.png")
+      url("./animations/question-block/questionMarkBlock_0003.png"),
+      url("./animations/question-block/questionMarkBlock_0003_night.png")
     );
   }
 }

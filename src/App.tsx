@@ -1,10 +1,9 @@
 import Hero from "./components/hero/hero";
 import NavBar from "./components/navbar/navbar";
 import "./App.css";
-import Technologies from "./components/technologies/technologies";
-import Skills from "./components/skills/skills";
 import Timeline from "./components/timeline/timeline";
 import Contact from "./components/contact/contact";
+import TechAndSkills from "./components/techAndSkills/techAndSkills";
 // import { useEffect, useState } from "react";
 
 function App() {
@@ -30,18 +29,7 @@ function App() {
       <main>
         <Hero />
         <div className="seperator" />
-        <section id="technologies">
-          <Technologies />
-          <Skills />
-          <img className="big-platform" aria-hidden />
-          <img className="upper-platform" aria-hidden />
-          <img className="thin-platform" aria-hidden />
-          <img className="big-coin coin-1" aria-hidden />
-          <img className="big-coin coin-2" aria-hidden />
-          <img className="big-coin coin-3" aria-hidden />
-          <img className="big-coin coin-4" aria-hidden />
-          <img className="turtle" aria-hidden />
-        </section>
+        <TechAndSkills />
         <div className="seperator" />
         <div className="seperator" />
         <Timeline />
